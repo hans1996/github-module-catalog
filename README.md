@@ -17,9 +17,9 @@ CLIs, services, plugins, and templates for larger systems.
 
 | Indexed repositories | GitHub Search matches | Last refresh |
 | ---: | ---: | --- |
-| **1,000** | **201,988** | **2026-11-28 20:15 UTC** |
+| **1,000** | **200,654** | **2026-11-29 07:39 UTC** |
 
-**Selection:** **100+ stars** · pushed since **2025-11-28** · public · non-archived · non-fork
+**Selection:** **100+ stars** · pushed since **2025-11-29** · public · non-archived · non-fork
 
 **Ranking:** stars descending, then repository ID. This is a top-ranked window, not an exhaustive index of GitHub.
 
@@ -31,8 +31,8 @@ Capability families overlap; one repository may appear in more than one family.
 
 | Family | Repositories | Fine-grained capability index |
 | --- | ---: | --- |
-| [`ai-ml`](catalog/modules/ai-ml.md) | 258 | [`ai-agent-framework`](catalog/modules/ai-agent-framework.md) (5) · [`computer-vision`](catalog/modules/computer-vision.md) (18) · [`llm-runtime`](catalog/modules/llm-runtime.md) (9) · [`model-training`](catalog/modules/model-training.md) (4) · [`rag-retrieval`](catalog/modules/rag-retrieval.md) (31) · [`speech-ai`](catalog/modules/speech-ai.md) (14) |
-| [`api-backend`](catalog/modules/api-backend.md) | 64 | [`api-gateway`](catalog/modules/api-gateway.md) (9) · `graphql-api` (0) · [`realtime-api`](catalog/modules/realtime-api.md) (1) · [`rest-api`](catalog/modules/rest-api.md) (6) · [`rpc-api`](catalog/modules/rpc-api.md) (2) |
+| [`ai-ml`](catalog/modules/ai-ml.md) | 259 | [`ai-agent-framework`](catalog/modules/ai-agent-framework.md) (5) · [`computer-vision`](catalog/modules/computer-vision.md) (18) · [`llm-runtime`](catalog/modules/llm-runtime.md) (9) · [`model-training`](catalog/modules/model-training.md) (4) · [`rag-retrieval`](catalog/modules/rag-retrieval.md) (31) · [`speech-ai`](catalog/modules/speech-ai.md) (14) |
+| [`api-backend`](catalog/modules/api-backend.md) | 65 | [`api-gateway`](catalog/modules/api-gateway.md) (9) · `graphql-api` (0) · [`realtime-api`](catalog/modules/realtime-api.md) (1) · [`rest-api`](catalog/modules/rest-api.md) (6) · [`rpc-api`](catalog/modules/rpc-api.md) (2) |
 | [`cli`](catalog/modules/cli.md) | 100 | [`package-manager`](catalog/modules/package-manager.md) (5) · [`shell-tooling`](catalog/modules/shell-tooling.md) (23) · [`terminal-emulator`](catalog/modules/terminal-emulator.md) (6) · [`terminal-ui`](catalog/modules/terminal-ui.md) (11) |
 | [`database-storage`](catalog/modules/database-storage.md) | 42 | [`cache-key-value`](catalog/modules/cache-key-value.md) (2) · [`document-database`](catalog/modules/document-database.md) (1) · [`object-storage`](catalog/modules/object-storage.md) (2) · [`relational-database`](catalog/modules/relational-database.md) (1) · [`search-engine`](catalog/modules/search-engine.md) (5) · [`vector-database`](catalog/modules/vector-database.md) (11) |
 | [`devops`](catalog/modules/devops.md) | 44 | [`ci-cd`](catalog/modules/ci-cd.md) (5) · [`configuration-management`](catalog/modules/configuration-management.md) (2) · [`container-tooling`](catalog/modules/container-tooling.md) (4) · [`infrastructure-as-code`](catalog/modules/infrastructure-as-code.md) (1) · [`kubernetes-tooling`](catalog/modules/kubernetes-tooling.md) (1) · [`observability`](catalog/modules/observability.md) (19) · [`distributed-tracing`](catalog/modules/distributed-tracing.md) (3) · [`error-tracking`](catalog/modules/error-tracking.md) (2) · [`log-management`](catalog/modules/log-management.md) (1) · `metrics-monitoring` (0) · [`profiling`](catalog/modules/profiling.md) (2) |
