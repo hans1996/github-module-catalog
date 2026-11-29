@@ -4,9 +4,9 @@
 
 Minimum stars: `100`; Pushed since: `2025-11-29T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `200654` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `200468` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 655 | 41570 | 2026-11-29T07:33:35Z | [apache/dubbo](https://github.com/apache/dubbo) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
-| 954 | 33450 | 2026-11-27T19:53:01Z | [zeromicro/go-zero](https://github.com/zeromicro/go-zero) | 0.97 | `MIT` | `safe_to_integrate` |
+| 655 | 41572 | 2026-11-29T09:14:25Z | [apache/dubbo](https://github.com/apache/dubbo) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
+| 955 | 33452 | 2026-11-29T15:21:41Z | [zeromicro/go-zero](https://github.com/zeromicro/go-zero) | 0.97 | `MIT` | `safe_to_integrate` |

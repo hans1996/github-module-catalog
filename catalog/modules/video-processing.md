@@ -4,17 +4,17 @@
 
 Minimum stars: `100`; Pushed since: `2025-11-29T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `200654` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `200468` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 59 | 156049 | 2026-11-26T20:25:25Z | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
-| 66 | 146325 | 2026-11-29T00:04:00Z | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 0.97 | `MIT` | `safe_to_integrate` |
-| 165 | 92254 | 2026-11-29T07:38:07Z | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
-| 198 | 84136 | 2026-11-16T06:55:27Z | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 219 | 80192 | 2026-11-29T00:47:03Z | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 0.95 | `GPL-2.0` | `discovery_only` |
-| 295 | 68344 | 2026-11-28T21:59:09Z | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 0.95 | `NOASSERTION` | `discovery_only` |
-| 457 | 51744 | 2026-11-29T07:03:02Z | [roboflow/supervision](https://github.com/roboflow/supervision) | 0.97 | `MIT` | `safe_to_integrate` |
-| 552 | 46523 | 2026-11-25T13:50:45Z | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 0.95 | `GPL-2.0` | `discovery_only` |
-| 767 | 38347 | 2026-11-28T12:08:36Z | [mpv-player/mpv](https://github.com/mpv-player/mpv) | 0.95 | `NOASSERTION` | `discovery_only` |
-| 783 | 37921 | 2026-11-26T20:50:38Z | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 59 | 156102 | 2026-11-26T20:25:25Z | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
+| 66 | 146542 | 2026-11-29T00:04:00Z | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 0.97 | `MIT` | `safe_to_integrate` |
+| 162 | 92613 | 2026-11-29T20:31:48Z | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
+| 196 | 84265 | 2026-11-16T06:55:27Z | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 220 | 80228 | 2026-11-29T00:47:03Z | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 0.95 | `GPL-2.0` | `discovery_only` |
+| 294 | 68416 | 2026-11-29T15:56:47Z | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 457 | 51744 | 2026-11-29T18:59:26Z | [roboflow/supervision](https://github.com/roboflow/supervision) | 0.97 | `MIT` | `safe_to_integrate` |
+| 552 | 46537 | 2026-11-25T13:50:45Z | [mifi/lossless-cut](https://github.com/mifi/lossless-cut) | 0.95 | `GPL-2.0` | `discovery_only` |
+| 767 | 38357 | 2026-11-29T11:58:55Z | [mpv-player/mpv](https://github.com/mpv-player/mpv) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 783 | 37927 | 2026-11-26T20:50:38Z | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
