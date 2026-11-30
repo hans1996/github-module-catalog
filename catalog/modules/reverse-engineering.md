@@ -2,15 +2,15 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-11-29T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-11-30T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `200468` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `202527` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 133 | 101698 | 2026-11-27T10:50:53Z | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 306 | 67131 | 2026-11-29T19:32:04Z | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 0.97 | `GPL-3.0` | `discovery_only` |
-| 411 | 56095 | 2026-11-29T16:39:56Z | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 0.97 | `GPL-2.0` | `discovery_only` |
-| 453 | 52107 | 2026-11-25T22:02:06Z | [skylot/jadx](https://github.com/skylot/jadx) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
-| 485 | 50435 | 2026-11-22T15:39:51Z | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 0.99 | `NOASSERTION` | `discovery_only` |
-| 575 | 45447 | 2026-11-14T13:59:55Z | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 0.75 | `MIT` | `safe_to_integrate` |
+| 133 | 101735 | 2026-11-27T10:50:53Z | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 306 | 67139 | 2026-11-30T07:27:16Z | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 0.97 | `GPL-3.0` | `discovery_only` |
+| 411 | 56111 | 2026-11-30T00:33:56Z | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 0.97 | `GPL-2.0` | `discovery_only` |
+| 453 | 52111 | 2026-11-25T22:02:06Z | [skylot/jadx](https://github.com/skylot/jadx) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
+| 485 | 50442 | 2026-11-22T15:39:51Z | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 0.99 | `NOASSERTION` | `discovery_only` |
+| 574 | 45474 | 2026-11-14T13:59:55Z | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 0.75 | `MIT` | `safe_to_integrate` |
