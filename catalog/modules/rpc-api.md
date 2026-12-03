@@ -2,11 +2,11 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-11-30T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-03T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `202527` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `201616` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 655 | 41572 | 2026-11-29T09:14:25Z | [apache/dubbo](https://github.com/apache/dubbo) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
-| 955 | 33452 | 2026-11-29T15:21:41Z | [zeromicro/go-zero](https://github.com/zeromicro/go-zero) | 0.97 | `MIT` | `safe_to_integrate` |
+| 657 | 41566 | 2026-12-03T02:17:50Z | [apache/dubbo](https://github.com/apache/dubbo) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
+| 960 | 33453 | 2026-12-03T02:40:00Z | [zeromicro/go-zero](https://github.com/zeromicro/go-zero) | 0.97 | `MIT` | `safe_to_integrate` |
