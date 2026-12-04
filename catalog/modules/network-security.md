@@ -2,11 +2,11 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-03T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-04T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `201616` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `201968` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 118 | 110961 | 2026-12-01T18:21:45Z | [fatedier/frp](https://github.com/fatedier/frp) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 387 | 58796 | 2026-12-03T07:39:38Z | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 0.95 | `BSD-3-Clause` | `safe_to_integrate` |
+| 119 | 111017 | 2026-12-01T18:21:45Z | [fatedier/frp](https://github.com/fatedier/frp) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 386 | 58848 | 2026-12-04T20:56:55Z | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 0.95 | `BSD-3-Clause` | `safe_to_integrate` |
