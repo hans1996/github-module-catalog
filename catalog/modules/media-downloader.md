@@ -4,9 +4,9 @@
 
 Minimum stars: `100`; Pushed since: `2025-12-05T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `202112` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `202316` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 26 | 212983 | 2026-12-05T06:51:48Z | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 0.99 | `Unlicense` | `safe_to_integrate` |
-| 522 | 47757 | 2026-04-06T11:59:56Z | [imputnet/cobalt](https://github.com/imputnet/cobalt) | 0.95 | `AGPL-3.0` | `discovery_only` |
+| 26 | 213145 | 2026-12-05T20:15:29Z | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 0.99 | `Unlicense` | `safe_to_integrate` |
+| 522 | 47771 | 2026-04-06T11:59:56Z | [imputnet/cobalt](https://github.com/imputnet/cobalt) | 0.95 | `AGPL-3.0` | `discovery_only` |

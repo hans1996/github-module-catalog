@@ -6,7 +6,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
 
 ## Capability map
 
-- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 261
+- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 262
   - [`ai-agent-framework`](modules/ai-agent-framework.md) — AI agent framework — 5
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
   - [`llm-runtime`](modules/llm-runtime.md) — LLM inference runtime — 9
@@ -51,7 +51,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`media-streaming`](modules/media-streaming.md) — Media streaming — 3
   - [`speech-ai`](modules/speech-ai.md) — Speech AI — 14
   - [`video-processing`](modules/video-processing.md) — Video processing — 10
-- [`security`](modules/security.md) — Security — 41
+- [`security`](modules/security.md) — Security — 42
   - [`auth`](modules/auth.md) — Authentication and authorization — 7
     - [`access-control`](modules/access-control.md) — Access control — 1
     - [`identity-provider`](modules/identity-provider.md) — Identity provider — 1
@@ -60,11 +60,11 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`cryptography`](modules/cryptography.md) — Cryptography — 2
   - [`malware-analysis`](modules/malware-analysis.md) — Malware analysis — 2
   - [`network-security`](modules/network-security.md) — Network security — 2
-  - [`penetration-testing`](modules/penetration-testing.md) — Penetration testing — 11
+  - [`penetration-testing`](modules/penetration-testing.md) — Penetration testing — 12
   - [`reverse-engineering`](modules/reverse-engineering.md) — Reverse engineering — 6
   - [`secrets-management`](modules/secrets-management.md) — Secrets management — 1
   - [`vulnerability-scanning`](modules/vulnerability-scanning.md) — Vulnerability scanning — 2
-- [`testing`](modules/testing.md) — Testing — 12
+- [`testing`](modules/testing.md) — Testing — 13
   - [`api-testing`](modules/api-testing.md) — API testing — 2
   - [`browser-e2e-testing`](modules/browser-e2e-testing.md) — Browser end-to-end testing — 2
   - `performance-testing` — Performance and load testing — 0
