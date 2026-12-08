@@ -6,29 +6,29 @@ Repositories can appear in multiple capability branches. Parent counts include r
 
 ## Capability map
 
-- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 261
+- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 262
   - [`ai-agent-framework`](modules/ai-agent-framework.md) — AI agent framework — 5
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
   - [`llm-runtime`](modules/llm-runtime.md) — LLM inference runtime — 9
   - [`model-training`](modules/model-training.md) — Model training and fine-tuning — 4
   - [`rag-retrieval`](modules/rag-retrieval.md) — Retrieval-augmented generation — 32
-  - [`speech-ai`](modules/speech-ai.md) — Speech AI — 13
+  - [`speech-ai`](modules/speech-ai.md) — Speech AI — 14
 - [`api-backend`](modules/api-backend.md) — API backend — 62
   - [`api-gateway`](modules/api-gateway.md) — API gateway and management — 9
   - `graphql-api` — GraphQL API server — 0
   - [`realtime-api`](modules/realtime-api.md) — Realtime API — 1
   - [`rest-api`](modules/rest-api.md) — REST API server — 7
   - [`rpc-api`](modules/rpc-api.md) — RPC API server — 2
-- [`cli`](modules/cli.md) — Command-line interface — 101
+- [`cli`](modules/cli.md) — Command-line interface — 102
   - [`package-manager`](modules/package-manager.md) — Package and dependency manager — 5
   - [`shell-tooling`](modules/shell-tooling.md) — Shell tooling — 23
   - [`terminal-emulator`](modules/terminal-emulator.md) — Terminal emulator — 6
   - [`terminal-ui`](modules/terminal-ui.md) — Terminal user interface — 11
-- [`database-storage`](modules/database-storage.md) — Database and storage — 44
+- [`database-storage`](modules/database-storage.md) — Database and storage — 43
   - [`cache-key-value`](modules/cache-key-value.md) — Cache and key-value store — 2
   - [`document-database`](modules/document-database.md) — Document and NoSQL database — 1
   - [`object-storage`](modules/object-storage.md) — Object and blob storage — 2
-  - [`relational-database`](modules/relational-database.md) — Relational database — 1
+  - `relational-database` — Relational database — 0
   - [`search-engine`](modules/search-engine.md) — Search engine — 6
   - [`vector-database`](modules/vector-database.md) — Vector database — 11
 - [`devops`](modules/devops.md) — DevOps and delivery — 47
@@ -43,13 +43,13 @@ Repositories can appear in multiple capability branches. Parent counts include r
     - [`log-management`](modules/log-management.md) — Logging and log management — 1
     - `metrics-monitoring` — Metrics and monitoring — 0
     - [`profiling`](modules/profiling.md) — Profiling and APM — 2
-- [`media`](modules/media.md) — Media processing — 66
+- [`media`](modules/media.md) — Media processing — 67
   - [`audio-processing`](modules/audio-processing.md) — Audio processing — 2
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
   - [`image-processing`](modules/image-processing.md) — Image processing — 5
   - [`media-downloader`](modules/media-downloader.md) — Media downloader — 2
   - [`media-streaming`](modules/media-streaming.md) — Media streaming — 3
-  - [`speech-ai`](modules/speech-ai.md) — Speech AI — 13
+  - [`speech-ai`](modules/speech-ai.md) — Speech AI — 14
   - [`video-processing`](modules/video-processing.md) — Video processing — 11
 - [`security`](modules/security.md) — Security — 43
   - [`auth`](modules/auth.md) — Authentication and authorization — 7
