@@ -2,10 +2,10 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-14T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-15T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `203630` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `203891` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 446 | 53485 | 2026-12-14T08:49:09Z | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 0.77 | `AGPL-3.0` | `discovery_only` |
+| 447 | 53549 | 2026-12-14T08:49:09Z | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 0.77 | `AGPL-3.0` | `discovery_only` |

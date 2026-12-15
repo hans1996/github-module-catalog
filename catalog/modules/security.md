@@ -2,52 +2,52 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-14T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-15T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `203630` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `203891` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 4 | 499119 | 2026-12-14T14:20:56Z | [morluto/rea](https://github.com/morluto/rea) | 0.95 | `MIT` | `safe_to_integrate` |
-| 15 | 322735 | 2026-12-14T04:56:25Z | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 0.75 | `MIT` | `safe_to_integrate` |
-| 101 | 122876 | 2026-12-14T05:16:58Z | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 0.97 | `MIT` | `safe_to_integrate` |
-| 112 | 115962 | 2026-12-14T14:19:48Z | [supabase/supabase](https://github.com/supabase/supabase) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 119 | 111220 | 2026-12-14T01:00:56Z | [fatedier/frp](https://github.com/fatedier/frp) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 135 | 103026 | 2026-12-11T20:07:01Z | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 171 | 92423 | 2026-12-12T08:38:18Z | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 0.95 | `MIT` | `safe_to_integrate` |
-| 187 | 87486 | 2026-12-14T14:25:11Z | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 0.75 | `MIT` | `safe_to_integrate` |
-| 227 | 80396 | 2026-12-14T02:26:58Z | [usestrix/strix](https://github.com/usestrix/strix) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 228 | 80188 | 2026-12-02T16:22:22Z | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 262 | 75318 | 2026-12-14T11:13:17Z | [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | 0.75 | `MIT` | `safe_to_integrate` |
-| 268 | 73684 | 2026-07-25T18:20:02Z | [unionlabs/union](https://github.com/unionlabs/union) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
-| 311 | 67207 | 2026-12-14T14:08:28Z | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 0.97 | `GPL-3.0` | `discovery_only` |
-| 390 | 58906 | 2026-12-14T14:23:59Z | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 0.95 | `BSD-3-Clause` | `safe_to_integrate` |
-| 416 | 56314 | 2026-12-14T00:37:56Z | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 0.97 | `GPL-2.0` | `discovery_only` |
-| 423 | 55908 | 2026-12-09T19:18:05Z | [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) | 0.75 | `MIT` | `safe_to_integrate` |
-| 441 | 54071 | 2026-11-09T23:48:58Z | [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 0.95 | `AGPL-3.0` | `discovery_only` |
-| 442 | 53827 | 2026-12-02T09:11:25Z | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 0.95 | `AGPL-3.0` | `discovery_only` |
-| 446 | 53485 | 2026-12-14T08:49:09Z | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 0.77 | `AGPL-3.0` | `discovery_only` |
-| 456 | 52334 | 2026-12-12T23:32:36Z | [skylot/jadx](https://github.com/skylot/jadx) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
-| 484 | 50591 | 2026-12-06T23:52:47Z | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 0.95 | `NOASSERTION` | `discovery_only` |
-| 529 | 47623 | 2026-12-14T13:45:37Z | [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 0.97 | `MIT` | `safe_to_integrate` |
-| 552 | 46852 | 2026-12-14T14:22:19Z | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 0.75 | `Apache-2.0` | `safe_to_integrate` |
-| 564 | 46303 | 2026-11-14T13:59:55Z | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 0.75 | `MIT` | `safe_to_integrate` |
-| 610 | 43857 | 2026-12-12T03:12:18Z | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 652 | 41948 | 2026-12-14T13:28:25Z | [soxoj/maigret](https://github.com/soxoj/maigret) | 0.97 | `MIT` | `safe_to_integrate` |
-| 688 | 41099 | 2026-12-14T14:17:33Z | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 697 | 40852 | 2026-12-14T12:29:30Z | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 0.97 | `BSD-3-Clause` | `safe_to_integrate` |
-| 719 | 40205 | 2026-12-14T14:11:17Z | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 737 | 39694 | 2026-12-14T08:18:53Z | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 0.97 | `MIT` | `safe_to_integrate` |
-| 750 | 39226 | 2026-12-13T12:27:40Z | [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | 0.97 | `NOASSERTION` | `discovery_only` |
-| 759 | 39012 | 2026-12-14T14:18:56Z | [directus/directus](https://github.com/directus/directus) | 0.77 | `NOASSERTION` | `discovery_only` |
-| 781 | 38360 | 2026-12-14T13:35:49Z | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
-| 783 | 38299 | 2026-12-14T04:36:07Z | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 0.77 | `MIT` | `safe_to_integrate` |
-| 808 | 37541 | 2026-12-10T04:50:04Z | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
-| 841 | 36640 | 2026-12-08T03:13:52Z | [hashicorp/vault](https://github.com/hashicorp/vault) | 0.99 | `NOASSERTION` | `discovery_only` |
-| 855 | 36201 | 2026-12-08T04:02:16Z | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 0.99 | `MIT` | `safe_to_integrate` |
-| 871 | 35810 | 2026-12-13T13:04:26Z | [lissy93/web-check](https://github.com/lissy93/web-check) | 0.95 | `MIT` | `safe_to_integrate` |
-| 917 | 34504 | 2026-12-14T14:00:20Z | [nginx/nginx](https://github.com/nginx/nginx) | 0.95 | `BSD-2-Clause` | `safe_to_integrate` |
-| 922 | 34464 | 2026-12-14T12:56:11Z | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 0.97 | `CC-BY-SA-4.0` | `discovery_only` |
-| 936 | 34075 | 2026-12-14T14:07:01Z | [Infisical/infisical](https://github.com/Infisical/infisical) | 0.95 | `NOASSERTION` | `discovery_only` |
-| 952 | 33774 | 2026-12-14T11:50:42Z | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 0.99 | `MIT` | `safe_to_integrate` |
+| 4 | 500155 | 2026-12-15T14:05:40Z | [morluto/rea](https://github.com/morluto/rea) | 0.95 | `MIT` | `safe_to_integrate` |
+| 15 | 323206 | 2026-12-15T13:35:58Z | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 0.75 | `MIT` | `safe_to_integrate` |
+| 100 | 123002 | 2026-12-15T05:16:39Z | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | 0.97 | `MIT` | `safe_to_integrate` |
+| 112 | 115989 | 2026-12-15T14:01:21Z | [supabase/supabase](https://github.com/supabase/supabase) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 119 | 111158 | 2026-12-15T09:16:51Z | [fatedier/frp](https://github.com/fatedier/frp) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 136 | 103113 | 2026-12-15T13:56:57Z | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 171 | 92439 | 2026-12-15T03:33:00Z | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 0.95 | `MIT` | `safe_to_integrate` |
+| 187 | 87857 | 2026-12-15T11:14:46Z | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 0.75 | `MIT` | `safe_to_integrate` |
+| 226 | 80541 | 2026-12-15T06:55:33Z | [usestrix/strix](https://github.com/usestrix/strix) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 230 | 80139 | 2026-12-02T16:22:22Z | [caddyserver/caddy](https://github.com/caddyserver/caddy) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 262 | 75340 | 2026-12-15T11:12:22Z | [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | 0.75 | `MIT` | `safe_to_integrate` |
+| 268 | 73686 | 2026-07-25T18:20:02Z | [unionlabs/union](https://github.com/unionlabs/union) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
+| 311 | 67213 | 2026-12-15T12:58:17Z | [xtekky/gpt4free](https://github.com/xtekky/gpt4free) | 0.97 | `GPL-3.0` | `discovery_only` |
+| 390 | 58932 | 2026-12-15T14:05:01Z | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 0.95 | `BSD-3-Clause` | `safe_to_integrate` |
+| 417 | 56332 | 2026-12-14T00:37:56Z | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 0.97 | `GPL-2.0` | `discovery_only` |
+| 424 | 55910 | 2026-12-15T00:02:01Z | [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) | 0.75 | `MIT` | `safe_to_integrate` |
+| 435 | 54380 | 2026-12-02T09:11:25Z | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 0.95 | `AGPL-3.0` | `discovery_only` |
+| 443 | 54090 | 2026-11-09T23:48:58Z | [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 0.95 | `AGPL-3.0` | `discovery_only` |
+| 447 | 53549 | 2026-12-14T08:49:09Z | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 0.77 | `AGPL-3.0` | `discovery_only` |
+| 457 | 52348 | 2026-12-14T23:50:35Z | [skylot/jadx](https://github.com/skylot/jadx) | 0.95 | `Apache-2.0` | `safe_to_integrate` |
+| 484 | 50599 | 2026-12-06T23:52:47Z | [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 528 | 47668 | 2026-12-14T17:10:10Z | [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 0.97 | `MIT` | `safe_to_integrate` |
+| 550 | 46894 | 2026-12-15T13:54:02Z | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 0.75 | `Apache-2.0` | `safe_to_integrate` |
+| 562 | 46405 | 2026-11-14T13:59:55Z | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 0.75 | `MIT` | `safe_to_integrate` |
+| 610 | 43880 | 2026-12-12T03:12:18Z | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 646 | 42338 | 2026-12-15T13:36:49Z | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 653 | 41971 | 2026-12-15T10:19:40Z | [soxoj/maigret](https://github.com/soxoj/maigret) | 0.97 | `MIT` | `safe_to_integrate` |
+| 701 | 40825 | 2026-12-15T10:44:14Z | [tailscale/tailscale](https://github.com/tailscale/tailscale) | 0.97 | `BSD-3-Clause` | `safe_to_integrate` |
+| 719 | 40249 | 2026-12-15T08:06:34Z | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 737 | 39697 | 2026-12-14T08:18:53Z | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 0.97 | `MIT` | `safe_to_integrate` |
+| 751 | 39240 | 2026-12-13T12:27:40Z | [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | 0.97 | `NOASSERTION` | `discovery_only` |
+| 761 | 39008 | 2026-12-15T13:53:46Z | [directus/directus](https://github.com/directus/directus) | 0.77 | `NOASSERTION` | `discovery_only` |
+| 775 | 38564 | 2026-12-15T08:36:40Z | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 0.77 | `MIT` | `safe_to_integrate` |
+| 782 | 38384 | 2026-12-15T14:06:03Z | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
+| 805 | 37599 | 2026-12-10T04:50:04Z | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
+| 839 | 36641 | 2026-12-08T03:13:52Z | [hashicorp/vault](https://github.com/hashicorp/vault) | 0.99 | `NOASSERTION` | `discovery_only` |
+| 856 | 36256 | 2026-12-08T04:02:16Z | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 0.99 | `MIT` | `safe_to_integrate` |
+| 873 | 35815 | 2026-12-13T13:04:26Z | [lissy93/web-check](https://github.com/lissy93/web-check) | 0.95 | `MIT` | `safe_to_integrate` |
+| 919 | 34499 | 2026-12-15T13:19:35Z | [nginx/nginx](https://github.com/nginx/nginx) | 0.95 | `BSD-2-Clause` | `safe_to_integrate` |
+| 922 | 34479 | 2026-12-15T07:03:41Z | [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 0.97 | `CC-BY-SA-4.0` | `discovery_only` |
+| 934 | 34146 | 2026-12-15T13:41:33Z | [Infisical/infisical](https://github.com/Infisical/infisical) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 950 | 33796 | 2026-12-14T22:31:38Z | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 0.99 | `MIT` | `safe_to_integrate` |
 | 967 | 33485 | 2026-06-15T14:56:43Z | [anoma/anoma](https://github.com/anoma/anoma) | 0.95 | `MIT` | `safe_to_integrate` |
