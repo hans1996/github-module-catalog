@@ -4,21 +4,21 @@
 
 Minimum stars: `100`; Pushed since: `2025-12-17T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `204931` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `205030` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 51 | 169927 | 2026-12-17T05:56:48Z | [huggingface/transformers](https://github.com/huggingface/transformers) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 66 | 149468 | 2026-12-17T06:01:30Z | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 0.97 | `MIT` | `safe_to_integrate` |
-| 88 | 129162 | 2026-12-17T05:12:58Z | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 113 | 114942 | 2026-08-31T17:19:19Z | [openai/whisper](https://github.com/openai/whisper) | 0.77 | `MIT` | `safe_to_integrate` |
-| 182 | 89103 | 2026-12-16T17:25:28Z | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 205 | 84404 | 2026-12-17T06:01:45Z | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 340 | 64647 | 2026-11-11T16:26:18Z | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 0.97 | `MIT` | `safe_to_integrate` |
-| 378 | 60280 | 2026-03-09T10:31:58Z | [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 0.97 | `NOASSERTION` | `discovery_only` |
-| 420 | 56184 | 2026-12-11T11:43:49Z | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 0.97 | `MIT` | `safe_to_integrate` |
-| 478 | 50912 | 2026-12-17T01:52:48Z | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 0.95 | `MIT` | `safe_to_integrate` |
-| 601 | 44215 | 2026-11-09T07:36:59Z | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 725 | 40065 | 2026-04-10T16:33:48Z | [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 829 | 36848 | 2026-03-03T14:59:58Z | [babysor/MockingBird](https://github.com/babysor/MockingBird) | 0.97 | `NOASSERTION` | `discovery_only` |
-| 933 | 34198 | 2026-12-07T20:06:15Z | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 0.97 | `NOASSERTION` | `discovery_only` |
+| 51 | 169947 | 2026-12-17T13:18:22Z | [huggingface/transformers](https://github.com/huggingface/transformers) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 66 | 149521 | 2026-12-17T06:01:30Z | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 0.97 | `MIT` | `safe_to_integrate` |
+| 88 | 129319 | 2026-12-17T07:49:55Z | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 113 | 114962 | 2026-08-31T17:19:19Z | [openai/whisper](https://github.com/openai/whisper) | 0.77 | `MIT` | `safe_to_integrate` |
+| 182 | 89205 | 2026-12-16T17:25:28Z | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 205 | 84425 | 2026-12-17T13:21:14Z | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 340 | 64656 | 2026-11-11T16:26:18Z | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 0.97 | `MIT` | `safe_to_integrate` |
+| 379 | 60283 | 2026-03-09T10:31:58Z | [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 0.97 | `NOASSERTION` | `discovery_only` |
+| 420 | 56195 | 2026-12-11T11:43:49Z | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 0.97 | `MIT` | `safe_to_integrate` |
+| 477 | 50920 | 2026-12-17T13:22:17Z | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 0.95 | `MIT` | `safe_to_integrate` |
+| 601 | 44226 | 2026-11-09T07:36:59Z | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 725 | 40064 | 2026-04-10T16:33:48Z | [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 829 | 36847 | 2026-03-03T14:59:58Z | [babysor/MockingBird](https://github.com/babysor/MockingBird) | 0.97 | `NOASSERTION` | `discovery_only` |
+| 933 | 34200 | 2026-12-07T20:06:15Z | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 0.97 | `NOASSERTION` | `discovery_only` |
