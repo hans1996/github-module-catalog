@@ -14,7 +14,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`rag-retrieval`](modules/rag-retrieval.md) — Retrieval-augmented generation — 32
   - [`speech-ai`](modules/speech-ai.md) — Speech AI — 14
 - [`api-backend`](modules/api-backend.md) — API backend — 62
-  - [`api-gateway`](modules/api-gateway.md) — API gateway and management — 9
+  - [`api-gateway`](modules/api-gateway.md) — API gateway and management — 10
   - `graphql-api` — GraphQL API server — 0
   - [`realtime-api`](modules/realtime-api.md) — Realtime API — 1
   - [`rest-api`](modules/rest-api.md) — REST API server — 7
