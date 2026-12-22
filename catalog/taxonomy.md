@@ -19,9 +19,9 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`realtime-api`](modules/realtime-api.md) — Realtime API — 1
   - [`rest-api`](modules/rest-api.md) — REST API server — 7
   - [`rpc-api`](modules/rpc-api.md) — RPC API server — 2
-- [`cli`](modules/cli.md) — Command-line interface — 101
+- [`cli`](modules/cli.md) — Command-line interface — 100
   - [`package-manager`](modules/package-manager.md) — Package and dependency manager — 5
-  - [`shell-tooling`](modules/shell-tooling.md) — Shell tooling — 23
+  - [`shell-tooling`](modules/shell-tooling.md) — Shell tooling — 22
   - [`terminal-emulator`](modules/terminal-emulator.md) — Terminal emulator — 6
   - [`terminal-ui`](modules/terminal-ui.md) — Terminal user interface — 11
 - [`database-storage`](modules/database-storage.md) — Database and storage — 43
