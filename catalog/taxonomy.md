@@ -31,18 +31,18 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - `relational-database` — Relational database — 0
   - [`search-engine`](modules/search-engine.md) — Search engine — 6
   - [`vector-database`](modules/vector-database.md) — Vector database — 11
-- [`devops`](modules/devops.md) — DevOps and delivery — 47
+- [`devops`](modules/devops.md) — DevOps and delivery — 46
   - [`ci-cd`](modules/ci-cd.md) — Continuous integration and delivery — 5
   - [`configuration-management`](modules/configuration-management.md) — Configuration management — 2
   - [`container-tooling`](modules/container-tooling.md) — Container tooling — 4
   - [`infrastructure-as-code`](modules/infrastructure-as-code.md) — Infrastructure as code — 1
   - [`kubernetes-tooling`](modules/kubernetes-tooling.md) — Kubernetes tooling — 1
-  - [`observability`](modules/observability.md) — Observability — 19
-    - [`distributed-tracing`](modules/distributed-tracing.md) — Distributed tracing — 3
+  - [`observability`](modules/observability.md) — Observability — 18
+    - [`distributed-tracing`](modules/distributed-tracing.md) — Distributed tracing — 2
     - [`error-tracking`](modules/error-tracking.md) — Error tracking — 2
-    - [`log-management`](modules/log-management.md) — Logging and log management — 1
+    - `log-management` — Logging and log management — 0
     - `metrics-monitoring` — Metrics and monitoring — 0
-    - [`profiling`](modules/profiling.md) — Profiling and APM — 2
+    - [`profiling`](modules/profiling.md) — Profiling and APM — 1
 - [`media`](modules/media.md) — Media processing — 66
   - [`audio-processing`](modules/audio-processing.md) — Audio processing — 2
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
