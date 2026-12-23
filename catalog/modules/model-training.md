@@ -2,13 +2,13 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-22T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-23T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
 Top `1000` of `206662` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 202 | 84961 | 2026-12-22T23:15:35Z | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 256 | 76673 | 2026-12-22T12:49:24Z | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
-| 394 | 58396 | 2026-12-22T21:42:50Z | [ultralytics/yolov5](https://github.com/ultralytics/yolov5) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 450 | 53363 | 2026-12-22T22:04:05Z | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 0.97 | `MIT` | `safe_to_integrate` |
+| 202 | 84981 | 2026-12-23T05:54:41Z | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 256 | 76680 | 2026-12-22T12:49:24Z | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
+| 394 | 58397 | 2026-12-22T21:42:50Z | [ultralytics/yolov5](https://github.com/ultralytics/yolov5) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 450 | 53369 | 2026-12-22T22:04:05Z | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 0.97 | `MIT` | `safe_to_integrate` |
