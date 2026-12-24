@@ -4,10 +4,10 @@
 
 Minimum stars: `100`; Pushed since: `2025-12-24T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `207402` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `207327` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 223 | 81595 | 2026-12-24T00:40:53Z | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 0.97 | `GPL-2.0` | `discovery_only` |
-| 295 | 70324 | 2026-12-24T13:52:59Z | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 0.95 | `NOASSERTION` | `discovery_only` |
-| 723 | 40341 | 2026-12-23T14:53:18Z | [videojs/video.js](https://github.com/videojs/video.js) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 223 | 81627 | 2026-12-24T00:40:53Z | [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | 0.97 | `GPL-2.0` | `discovery_only` |
+| 295 | 70363 | 2026-12-24T20:49:53Z | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 723 | 40343 | 2026-12-23T14:53:18Z | [videojs/video.js](https://github.com/videojs/video.js) | 0.95 | `NOASSERTION` | `discovery_only` |
