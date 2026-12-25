@@ -2,11 +2,11 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-24T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-25T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `207327` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `207310` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 850 | 36712 | 2026-12-21T21:05:55Z | [hashicorp/vault](https://github.com/hashicorp/vault) | 0.99 | `NOASSERTION` | `discovery_only` |
-| 929 | 34469 | 2026-12-24T22:18:21Z | [Infisical/infisical](https://github.com/Infisical/infisical) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 850 | 36711 | 2026-12-21T21:05:55Z | [hashicorp/vault](https://github.com/hashicorp/vault) | 0.99 | `NOASSERTION` | `discovery_only` |
+| 929 | 34475 | 2026-12-24T22:18:21Z | [Infisical/infisical](https://github.com/Infisical/infisical) | 0.95 | `NOASSERTION` | `discovery_only` |
