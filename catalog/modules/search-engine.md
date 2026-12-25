@@ -4,13 +4,13 @@
 
 Minimum stars: `100`; Pushed since: `2025-12-25T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `207425` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `207737` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 188 | 87505 | 2026-12-25T06:28:21Z | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 0.75 | `MIT` | `safe_to_integrate` |
-| 235 | 79598 | 2026-12-25T11:01:59Z | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 0.99 | `NOASSERTION` | `discovery_only` |
-| 381 | 60320 | 2026-12-23T15:54:22Z | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 0.99 | `NOASSERTION` | `discovery_only` |
-| 715 | 40831 | 2026-12-25T07:42:39Z | [searxng/searxng](https://github.com/searxng/searxng) | 0.95 | `AGPL-3.0` | `discovery_only` |
-| 780 | 38674 | 2026-12-01T18:45:16Z | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 0.95 | `MIT` | `safe_to_integrate` |
-| 867 | 36187 | 2026-12-25T11:36:06Z | [qdrant/qdrant](https://github.com/qdrant/qdrant) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
+| 188 | 87596 | 2026-12-25T06:28:21Z | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 0.75 | `MIT` | `safe_to_integrate` |
+| 235 | 79598 | 2026-12-25T14:22:40Z | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 0.99 | `NOASSERTION` | `discovery_only` |
+| 381 | 60324 | 2026-12-23T15:54:22Z | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 0.99 | `NOASSERTION` | `discovery_only` |
+| 714 | 40842 | 2026-12-25T16:08:40Z | [searxng/searxng](https://github.com/searxng/searxng) | 0.95 | `AGPL-3.0` | `discovery_only` |
+| 780 | 38678 | 2026-12-01T18:45:16Z | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 0.95 | `MIT` | `safe_to_integrate` |
+| 867 | 36192 | 2026-12-25T21:59:24Z | [qdrant/qdrant](https://github.com/qdrant/qdrant) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
