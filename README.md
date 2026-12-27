@@ -17,7 +17,7 @@ CLIs, services, plugins, and templates for larger systems.
 
 | Indexed repositories | GitHub Search matches | Last refresh |
 | ---: | ---: | --- |
-| **1,000** | **208,165** | **2026-12-27 05:57 UTC** |
+| **1,000** | **208,306** | **2026-12-27 13:33 UTC** |
 
 **Selection:** **100+ stars** · pushed since **2025-12-27** · public · non-archived · non-fork
 
