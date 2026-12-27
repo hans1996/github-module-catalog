@@ -2,24 +2,24 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-26T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-27T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `208142` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `208165` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 52 | 170356 | 2026-12-25T23:16:06Z | [huggingface/transformers](https://github.com/huggingface/transformers) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 66 | 150946 | 2026-12-26T12:23:20Z | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 0.97 | `MIT` | `safe_to_integrate` |
-| 84 | 136062 | 2026-12-26T21:53:37Z | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 113 | 115776 | 2026-08-31T17:19:19Z | [openai/whisper](https://github.com/openai/whisper) | 0.77 | `MIT` | `safe_to_integrate` |
-| 177 | 91218 | 2026-12-24T17:43:12Z | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 199 | 85335 | 2026-12-26T21:57:52Z | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 333 | 65501 | 2026-11-11T16:26:18Z | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 0.97 | `MIT` | `safe_to_integrate` |
-| 382 | 60299 | 2026-03-09T10:31:58Z | [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 0.97 | `NOASSERTION` | `discovery_only` |
-| 421 | 56490 | 2026-12-11T11:43:49Z | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 0.97 | `MIT` | `safe_to_integrate` |
-| 475 | 51160 | 2026-12-26T21:49:25Z | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 0.95 | `MIT` | `safe_to_integrate` |
-| 599 | 44663 | 2026-11-09T07:36:59Z | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 730 | 40227 | 2026-04-10T16:33:48Z | [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | 0.97 | `AGPL-3.0` | `discovery_only` |
-| 847 | 36837 | 2026-12-25T17:57:16Z | [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) | 0.95 | `MIT` | `safe_to_integrate` |
-| 932 | 34366 | 2026-12-07T20:06:15Z | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 0.97 | `NOASSERTION` | `discovery_only` |
-| 974 | 33587 | 2026-11-26T09:48:06Z | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 0.95 | `NOASSERTION` | `discovery_only` |
+| 52 | 170375 | 2026-12-26T22:49:47Z | [huggingface/transformers](https://github.com/huggingface/transformers) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 66 | 150979 | 2026-12-27T05:14:20Z | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 0.97 | `MIT` | `safe_to_integrate` |
+| 83 | 136171 | 2026-12-27T05:56:34Z | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 113 | 115822 | 2026-08-31T17:19:19Z | [openai/whisper](https://github.com/openai/whisper) | 0.77 | `MIT` | `safe_to_integrate` |
+| 178 | 91271 | 2026-12-24T17:43:12Z | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 199 | 85378 | 2026-12-27T05:56:18Z | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 334 | 65515 | 2026-11-11T16:26:18Z | [bilibili/GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | 0.97 | `MIT` | `safe_to_integrate` |
+| 383 | 60297 | 2026-03-09T10:31:58Z | [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 0.97 | `NOASSERTION` | `discovery_only` |
+| 422 | 56495 | 2026-12-11T11:43:49Z | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 0.97 | `MIT` | `safe_to_integrate` |
+| 476 | 51165 | 2026-12-27T04:38:18Z | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 0.95 | `MIT` | `safe_to_integrate` |
+| 601 | 44696 | 2026-11-09T07:36:59Z | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 731 | 40228 | 2026-04-10T16:33:48Z | [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | 0.97 | `AGPL-3.0` | `discovery_only` |
+| 848 | 36835 | 2026-12-27T02:21:30Z | [babysor/UniversalThroat](https://github.com/babysor/UniversalThroat) | 0.95 | `MIT` | `safe_to_integrate` |
+| 933 | 34370 | 2026-12-07T20:06:15Z | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 0.97 | `NOASSERTION` | `discovery_only` |
+| 970 | 33661 | 2026-11-26T09:48:06Z | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 0.95 | `NOASSERTION` | `discovery_only` |

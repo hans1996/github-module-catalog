@@ -43,15 +43,15 @@ Repositories can appear in multiple capability branches. Parent counts include r
     - `log-management` — Logging and log management — 0
     - `metrics-monitoring` — Metrics and monitoring — 0
     - [`profiling`](modules/profiling.md) — Profiling and APM — 1
-- [`media`](modules/media.md) — Media processing — 67
+- [`media`](modules/media.md) — Media processing — 66
   - [`audio-processing`](modules/audio-processing.md) — Audio processing — 2
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
-  - [`image-processing`](modules/image-processing.md) — Image processing — 5
+  - [`image-processing`](modules/image-processing.md) — Image processing — 4
   - [`media-downloader`](modules/media-downloader.md) — Media downloader — 2
   - [`media-streaming`](modules/media-streaming.md) — Media streaming — 3
   - [`speech-ai`](modules/speech-ai.md) — Speech AI — 15
   - [`video-processing`](modules/video-processing.md) — Video processing — 12
-- [`security`](modules/security.md) — Security — 43
+- [`security`](modules/security.md) — Security — 42
   - [`auth`](modules/auth.md) — Authentication and authorization — 7
     - [`access-control`](modules/access-control.md) — Access control — 1
     - [`identity-provider`](modules/identity-provider.md) — Identity provider — 1
