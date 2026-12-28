@@ -2,22 +2,22 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-27T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2025-12-28T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `208306` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `208538` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 132 | 105817 | 2026-06-15T11:41:04Z | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 0.95 | `CC-BY-SA-4.0` | `discovery_only` |
-| 138 | 103582 | 2026-12-26T21:11:25Z | [microsoft/playwright](https://github.com/microsoft/playwright) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
-| 161 | 96010 | 2026-12-27T04:01:39Z | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
-| 174 | 92107 | 2026-12-27T07:22:30Z | [storybookjs/storybook](https://github.com/storybookjs/storybook) | 0.99 | `MIT` | `safe_to_integrate` |
-| 216 | 82564 | 2026-12-24T18:17:07Z | [usestrix/strix](https://github.com/usestrix/strix) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
-| 228 | 81223 | 2026-12-14T13:53:22Z | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 0.97 | `MIT` | `safe_to_integrate` |
-| 444 | 54484 | 2026-12-27T09:20:11Z | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 0.77 | `AGPL-3.0` | `discovery_only` |
-| 479 | 51121 | 2026-12-27T09:34:36Z | [cypress-io/cypress](https://github.com/cypress-io/cypress) | 0.99 | `MIT` | `safe_to_integrate` |
-| 509 | 49036 | 2026-12-26T22:07:34Z | [usebruno/bruno](https://github.com/usebruno/bruno) | 0.99 | `MIT` | `safe_to_integrate` |
-| 560 | 46920 | 2026-12-20T03:20:13Z | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 0.75 | `MIT` | `safe_to_integrate` |
-| 583 | 45473 | 2026-12-27T11:55:56Z | [jestjs/jest](https://github.com/jestjs/jest) | 0.99 | `MIT` | `safe_to_integrate` |
-| 739 | 39939 | 2026-12-23T20:03:35Z | [google/googletest](https://github.com/google/googletest) | 0.75 | `BSD-3-Clause` | `safe_to_integrate` |
-| 839 | 37010 | 2026-12-08T04:02:16Z | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 0.77 | `MIT` | `safe_to_integrate` |
+| 133 | 105815 | 2026-06-15T11:41:04Z | [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 0.95 | `CC-BY-SA-4.0` | `discovery_only` |
+| 138 | 103667 | 2026-12-27T22:43:20Z | [microsoft/playwright](https://github.com/microsoft/playwright) | 0.99 | `Apache-2.0` | `safe_to_integrate` |
+| 161 | 96012 | 2026-12-27T04:01:39Z | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | 0.97 | `Apache-2.0` | `safe_to_integrate` |
+| 174 | 92111 | 2026-12-27T07:22:30Z | [storybookjs/storybook](https://github.com/storybookjs/storybook) | 0.99 | `MIT` | `safe_to_integrate` |
+| 213 | 82833 | 2026-12-24T18:17:07Z | [usestrix/strix](https://github.com/usestrix/strix) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
+| 229 | 81232 | 2026-12-14T13:53:22Z | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 0.97 | `MIT` | `safe_to_integrate` |
+| 431 | 55424 | 2026-12-28T05:47:31Z | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 0.77 | `AGPL-3.0` | `discovery_only` |
+| 478 | 51128 | 2026-12-28T04:40:12Z | [cypress-io/cypress](https://github.com/cypress-io/cypress) | 0.99 | `MIT` | `safe_to_integrate` |
+| 508 | 49046 | 2026-12-28T05:21:06Z | [usebruno/bruno](https://github.com/usebruno/bruno) | 0.99 | `MIT` | `safe_to_integrate` |
+| 556 | 46948 | 2026-12-20T03:20:13Z | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 0.75 | `MIT` | `safe_to_integrate` |
+| 584 | 45473 | 2026-12-28T05:26:22Z | [jestjs/jest](https://github.com/jestjs/jest) | 0.99 | `MIT` | `safe_to_integrate` |
+| 741 | 39942 | 2026-12-28T02:44:20Z | [google/googletest](https://github.com/google/googletest) | 0.75 | `BSD-3-Clause` | `safe_to_integrate` |
+| 838 | 37064 | 2026-12-08T04:02:16Z | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 0.77 | `MIT` | `safe_to_integrate` |
