@@ -6,7 +6,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
 
 ## Capability map
 
-- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 262
+- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 263
   - [`ai-agent-framework`](modules/ai-agent-framework.md) — AI agent framework — 5
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
   - [`llm-runtime`](modules/llm-runtime.md) — LLM inference runtime — 9
@@ -19,7 +19,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`realtime-api`](modules/realtime-api.md) — Realtime API — 1
   - [`rest-api`](modules/rest-api.md) — REST API server — 7
   - [`rpc-api`](modules/rpc-api.md) — RPC API server — 2
-- [`cli`](modules/cli.md) — Command-line interface — 98
+- [`cli`](modules/cli.md) — Command-line interface — 99
   - [`package-manager`](modules/package-manager.md) — Package and dependency manager — 5
   - [`shell-tooling`](modules/shell-tooling.md) — Shell tooling — 22
   - [`terminal-emulator`](modules/terminal-emulator.md) — Terminal emulator — 6
@@ -44,7 +44,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
     - `metrics-monitoring` — Metrics and monitoring — 0
     - [`profiling`](modules/profiling.md) — Profiling and APM — 1
 - [`media`](modules/media.md) — Media processing — 66
-  - [`audio-processing`](modules/audio-processing.md) — Audio processing — 2
+  - [`audio-processing`](modules/audio-processing.md) — Audio processing — 3
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
   - [`image-processing`](modules/image-processing.md) — Image processing — 4
   - [`media-downloader`](modules/media-downloader.md) — Media downloader — 2
