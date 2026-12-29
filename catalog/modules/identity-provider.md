@@ -4,8 +4,8 @@
 
 Minimum stars: `100`; Pushed since: `2025-12-29T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `208931` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `208626` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 778 | 38803 | 2026-12-29T06:29:20Z | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 0.77 | `Apache-2.0` | `safe_to_integrate` |
+| 778 | 38805 | 2026-12-29T17:30:24Z | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 0.77 | `Apache-2.0` | `safe_to_integrate` |

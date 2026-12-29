@@ -4,9 +4,9 @@
 
 Minimum stars: `100`; Pushed since: `2025-12-29T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `208931` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `208626` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 171 | 92584 | 2026-12-29T06:49:50Z | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 0.97 | `MIT` | `safe_to_integrate` |
-| 983 | 33469 | 2026-06-15T14:56:43Z | [anoma/anoma](https://github.com/anoma/anoma) | 0.95 | `MIT` | `safe_to_integrate` |
+| 171 | 92585 | 2026-12-29T06:49:50Z | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 0.97 | `MIT` | `safe_to_integrate` |
+| 983 | 33468 | 2026-06-15T14:56:43Z | [anoma/anoma](https://github.com/anoma/anoma) | 0.95 | `MIT` | `safe_to_integrate` |
