@@ -2,10 +2,10 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-31T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2026-01-01T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `208689` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `208839` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 489 | 50697 | 2026-12-30T00:05:24Z | [hashicorp/terraform](https://github.com/hashicorp/terraform) | 0.97 | `NOASSERTION` | `discovery_only` |
+| 489 | 50713 | 2026-12-30T00:05:24Z | [hashicorp/terraform](https://github.com/hashicorp/terraform) | 0.97 | `NOASSERTION` | `discovery_only` |

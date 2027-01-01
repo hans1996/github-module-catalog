@@ -6,7 +6,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
 
 ## Capability map
 
-- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 262
+- [`ai-ml`](modules/ai-ml.md) — Artificial intelligence and machine learning — 263
   - [`ai-agent-framework`](modules/ai-agent-framework.md) — AI agent framework — 5
   - [`computer-vision`](modules/computer-vision.md) — Computer vision — 18
   - [`llm-runtime`](modules/llm-runtime.md) — LLM inference runtime — 9
@@ -19,7 +19,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`realtime-api`](modules/realtime-api.md) — Realtime API — 1
   - [`rest-api`](modules/rest-api.md) — REST API server — 7
   - [`rpc-api`](modules/rpc-api.md) — RPC API server — 2
-- [`cli`](modules/cli.md) — Command-line interface — 99
+- [`cli`](modules/cli.md) — Command-line interface — 100
   - [`package-manager`](modules/package-manager.md) — Package and dependency manager — 5
   - [`shell-tooling`](modules/shell-tooling.md) — Shell tooling — 22
   - [`terminal-emulator`](modules/terminal-emulator.md) — Terminal emulator — 6
@@ -51,7 +51,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`media-streaming`](modules/media-streaming.md) — Media streaming — 3
   - [`speech-ai`](modules/speech-ai.md) — Speech AI — 15
   - [`video-processing`](modules/video-processing.md) — Video processing — 12
-- [`security`](modules/security.md) — Security — 42
+- [`security`](modules/security.md) — Security — 43
   - [`auth`](modules/auth.md) — Authentication and authorization — 7
     - [`access-control`](modules/access-control.md) — Access control — 1
     - [`identity-provider`](modules/identity-provider.md) — Identity provider — 1
@@ -60,7 +60,7 @@ Repositories can appear in multiple capability branches. Parent counts include r
   - [`cryptography`](modules/cryptography.md) — Cryptography — 2
   - [`malware-analysis`](modules/malware-analysis.md) — Malware analysis — 2
   - [`network-security`](modules/network-security.md) — Network security — 2
-  - [`penetration-testing`](modules/penetration-testing.md) — Penetration testing — 12
+  - [`penetration-testing`](modules/penetration-testing.md) — Penetration testing — 13
   - [`reverse-engineering`](modules/reverse-engineering.md) — Reverse engineering — 6
   - [`secrets-management`](modules/secrets-management.md) — Secrets management — 2
   - [`vulnerability-scanning`](modules/vulnerability-scanning.md) — Vulnerability scanning — 2

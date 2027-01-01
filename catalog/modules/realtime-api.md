@@ -2,10 +2,10 @@
 
 ## Selection
 
-Minimum stars: `100`; Pushed since: `2025-12-31T00:00:00Z`.
+Minimum stars: `100`; Pushed since: `2026-01-01T00:00:00Z`.
 Archived: `false`; forks: `false`; visibility: `public`; Order: `stars desc`.
-Top `1000` of `208689` matching repositories; result limit: `1000`; pages fetched: `10`.
+Top `1000` of `208839` matching repositories; result limit: `1000`; pages fetched: `10`.
 
 | Rank | Stars | Last push | Repository | Confidence | License | Reuse status |
 | ---: | ---: | --- | --- | ---: | --- | --- |
-| 352 | 63304 | 2026-12-18T14:54:12Z | [socketio/socket.io](https://github.com/socketio/socket.io) | 0.77 | `MIT` | `safe_to_integrate` |
+| 352 | 63303 | 2026-12-18T14:54:12Z | [socketio/socket.io](https://github.com/socketio/socket.io) | 0.77 | `MIT` | `safe_to_integrate` |
