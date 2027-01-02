@@ -17,9 +17,9 @@ CLIs, services, plugins, and templates for larger systems.
 
 | Indexed repositories | GitHub Search matches | Last refresh |
 | ---: | ---: | --- |
-| **1,000** | **209,050** | **2027-01-01 19:59 UTC** |
+| **1,000** | **209,122** | **2027-01-02 06:41 UTC** |
 
-**Selection:** **100+ stars** · pushed since **2026-01-01** · public · non-archived · non-fork
+**Selection:** **100+ stars** · pushed since **2026-01-02** · public · non-archived · non-fork
 
 **Ranking:** stars descending, then repository ID. This is a top-ranked window, not an exhaustive index of GitHub.
 
